@@ -1,7 +1,8 @@
 ---
 title: "Pourquoi j'ai quitté l'IDE IA pour le terminal, et l'outillage que j'ai dû construire"
-description: "J'ai troqué mon IDE boosté à l'IA contre un agent en terminal. Ça a tenu, non pas parce que le terminal est plus cool, mais parce qu'il est composable. Voici ce qui a changé, les vrais compromis, et les outils que j'ai dû bâtir."
+description: "J'ai troqué mon IDE IA contre un agent en terminal. Ça a tenu parce qu'il est composable, pas parce qu'il est plus cool. Les compromis et les outils bâtis."
 publishDate: 2026-07-01
+updatedDate: 2026-12-04
 tags: ["IA", "Software Engineering"]
 keywords: ["Claude Code", "agents CLI", "IDE IA vs terminal", "agent IA terminal", "trimcp", "semtree", "MCP", "outils développeur Rust"]
 img: "/assets/blog/why-i-left-the-ai-ide-for-the-terminal.webp"

@@ -1,7 +1,8 @@
 ---
 title: "Déployer une app RAG Rust sur AWS avec Terraform : pourquoi j'ai choisi EC2 plutôt que Bedrock"
-description: "Retour d'expérience concret sur le déploiement d'une application RAG en Rust sur AWS EC2 avec Terraform : gestion des données Qdrant sur EBS, CI/CD GitLab sans credentials statiques, et les vrais arbitrages entre self-hosting et AWS Bedrock."
+description: "Pourquoi j'ai déployé une app RAG Rust sur EC2 avec Terraform plutôt que Bedrock : données Qdrant sur EBS, OIDC GitLab et vrais arbitrages."
 publishDate: 2026-05-30
+updatedDate: 2026-12-04
 tags: ["DevOps", "AWS", "Rust"]
 keywords: ["Terraform", "AWS", "EC2", "Qdrant", "RAG", "Rust", "Bedrock", "self-hosted", "GitLab CI", "OIDC", "IaC"]
 img: "/assets/deploying-rust-rag-aws-terraform.webp"
