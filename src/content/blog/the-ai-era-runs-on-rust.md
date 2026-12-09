@@ -9,7 +9,7 @@ img_alt: "A terminal showing a chain of Rust-based developer tools feeding an AI
 draft: true
 lang: "en"
 relatedPosts: ["semtree-local-semantic-code-search-rust", "why-i-left-the-ai-ide-for-the-terminal"]
-relatedWork: ["rustkit-ai"]
+relatedWork: ["semtree"]
 ---
 
 Look at the tools you actually reach for in a day. Not the frameworks you argue about, the small sharp ones you invoke without thinking. `ripgrep` for search. `fd` for finding files. `uv` for Python environments. `ruff` for linting. `biome` for JavaScript formatting. Delta for diffs. There's a pattern hiding in that list, and once you see it you can't unsee it: they're almost all written in Rust.
@@ -56,7 +56,7 @@ So the claim isn't "Rust is eating software." It's narrower and, I think, more i
 
 This isn't a spectator take for me. When I moved my own agent workflow into the terminal, the pieces I had to build sat directly in the agent's hot path, and that made the language choice obvious.
 
-[trimcp](https://github.com/rustkit-ai/trimcp) is an MCP proxy that sits between an agent and its tools and compresses what comes back, so the agent pays for signal instead of noise. A proxy on the hot path cannot itself be slow or flaky, or it defeats its own purpose. [semtree](https://github.com/rustkit-ai/semtree) does on-device semantic code search using tree-sitter and local embeddings, which only works because the Rust building blocks for parsing and embedding already exist. Both are part of [rustkit-ai](/work/rustkit-ai). I also lean on [RTK](https://www.rtk-ai.app/) (Rust Token Killer), an open-source CLI proxy I didn't build but wired into my setup, and it's telling that a third-party tool solving the same class of problem landed on the same language.
+[trimcp](https://github.com/rustkit-ai/trimcp) is an MCP proxy that sits between an agent and its tools and compresses what comes back, so the agent pays for signal instead of noise. A proxy on the hot path cannot itself be slow or flaky, or it defeats its own purpose. [semtree](https://github.com/Strawbang/semtree) does on-device semantic code search using tree-sitter and local embeddings, which only works because the Rust building blocks for parsing and embedding already exist. I also lean on [RTK](https://www.rtk-ai.app/) (Rust Token Killer), an open-source CLI proxy I didn't build but wired into my setup, and it's telling that a third-party tool solving the same class of problem landed on the same language.
 
 None of us coordinated that. We each independently reached for Rust because the problem, tooling in an agent's hot path, kept pointing there.
 
@@ -66,4 +66,4 @@ The next time you notice that a tool you love is written in Rust, don't read it 
 
 In the next post I'll go one level down and take apart a concrete example: [semtree](/blog/semtree-local-semantic-code-search-rust), and why doing semantic code search *on your own machine*, with no API keys, only became practical because of this same shift.
 
-*trimcp and semtree are the Rust tooling I build under [rustkit-ai](/work/rustkit-ai). This is the first post in a short series on why Rust and the AI era found each other.*
+*trimcp and semtree are open-source Rust tools I build; [semtree](/work/semtree) is my main project. This is the first post in a short series on why Rust and the AI era found each other.*

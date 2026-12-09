@@ -9,14 +9,14 @@ img_alt: "Schéma de code parsé par tree-sitter, embarqué en local et indexé 
 draft: true
 lang: "fr"
 relatedPosts: ["the-ai-era-runs-on-rust", "why-i-left-the-ai-ide-for-the-terminal"]
-relatedWork: ["rustkit-ai"]
+relatedWork: ["semtree"]
 ---
 
 Confie un vrai dépôt à un agent de code et observe où part le temps. Une part étonnante ne va pas à écrire du code. Elle va à le *trouver* : grepper un symbole, ouvrir le mauvais fichier, re-grepper avec une autre intuition, suivre un import, faire marche arrière. Sur un petit projet, c'est quelques secondes. Sur une codebase grande ou legacy, ça peut avaler la moitié d'une session, et chacune de ces lectures en cul-de-sac, ce sont des tokens que tu as payés.
 
 La cause racine est simple et ancienne : `grep` cherche des mots, pas du sens. Si la logique que tu veux s'appelle `computeInvoiceTotal` et que tu cherches « facturation », tu n'obtiens rien, alors même que cette fonction *est* la facturation. Un humain comble ce fossé avec sa mémoire et son intuition. Un agent lâché dans un dépôt inconnu n'a ni l'une ni l'autre. Il lui faut un moyen de demander « où est le code qui fait X ? » et d'obtenir une réponse fondée sur ce que le code *veut dire*, pas sur les mots qui s'y trouvent par hasard.
 
-C'est le fossé que [semtree](https://github.com/rustkit-ai/semtree) comble, et le point intéressant est la contrainte que je lui ai imposée : tout tourne sur ta propre machine. Pas de cloud, pas de clé d'API, rien ne quitte ton portable. Ce billet explique comment ça marche, et pourquoi ce n'est devenu praticable qu'à cause du glissement Rust dont je parlais dans [le billet précédent](/fr/blog/the-ai-era-runs-on-rust).
+C'est le fossé que [semtree](https://github.com/Strawbang/semtree) comble, et le point intéressant est la contrainte que je lui ai imposée : tout tourne sur ta propre machine. Pas de cloud, pas de clé d'API, rien ne quitte ton portable. Ce billet explique comment ça marche, et pourquoi ce n'est devenu praticable qu'à cause du glissement Rust dont je parlais dans [le billet précédent](/fr/blog/the-ai-era-runs-on-rust).
 
 ## Ce que « sémantique » t'apporte vraiment
 
@@ -65,4 +65,4 @@ Si semtree peut tourner entièrement sur ta machine, sans clé et sans cloud, ce
 
 Ensuite, et pour clore la série, je passe au personnel sur le langage lui-même : [ce qui a vraiment cliqué quand je suis passé de JavaScript et Java à Rust](/fr/blog/from-javascript-java-to-rust-what-clicked), et ce qui n'a pas cliqué.
 
-*semtree est open source et fait partie de [rustkit-ai](/fr/experiences/rustkit-ai), l'org où je construis mon outillage Rust pour le développement assisté par IA.*
+*semtree est open source ([GitHub](https://github.com/Strawbang/semtree)), et c'est mon projet principal. Plus de détails sur [sa page](/fr/experiences/semtree).*

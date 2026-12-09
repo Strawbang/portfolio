@@ -9,7 +9,7 @@ img_alt: "Une session terminal exécutant un agent IA aux côtés de git, du she
 draft: false
 lang: "fr"
 relatedPosts: ["claude-code-jira-mcp-legacy-codebase", "model-context-protocol-mcp-cli-rust-ide"]
-relatedWork: ["rustkit-ai"]
+relatedWork: ["semtree"]
 ---
 
 Pendant environ un an, mon assistant de code a vécu dans mon éditeur. L'autocomplétion dans la marge, un panneau de chat à droite, des diffs en ligne que j'acceptais d'une touche. C'était bien. Puis un après-midi, je l'ai fermé, j'ai ouvert un terminal, et j'ai confié les mêmes tâches à un agent en ligne de commande.
@@ -69,7 +69,7 @@ Trois problèmes ont surgi presque immédiatement.
 
 **Les commandes étaient trop coûteuses.** Beaucoup d'opérations de dev courantes produisent bien plus de sortie que ce dont l'agent a besoin. Celui-là, je n'ai pas eu à le construire : [**RTK**](https://www.rtk-ai.app/) (Rust Token Killer) est un proxy CLI open source qui réécrit de façon transparente les commandes usuelles pour ne renvoyer que le signal. Je l'ai branché via les hooks de Claude Code, donc sans surcoût dans le prompt et sans rien à retenir de ma part.
 
-**Trouver le bon code était trop lent.** Sur un gros dépôt, un agent peut gâcher la moitié d'une session juste à redécouvrir la structure. [**semtree**](https://github.com/rustkit-ai/semtree) fait de la recherche de code sémantique en local (parsing tree-sitter, embeddings locaux, index HNSW, zéro clé d'API) pour que l'agent demande « où est la logique qui fait X ? » et obtienne le code pertinent, pas mille résultats de grep.
+**Trouver le bon code était trop lent.** Sur un gros dépôt, un agent peut gâcher la moitié d'une session juste à redécouvrir la structure. [**semtree**](https://github.com/Strawbang/semtree) fait de la recherche de code sémantique en local (parsing tree-sitter, embeddings locaux, index HNSW, zéro clé d'API) pour que l'agent demande « où est la logique qui fait X ? » et obtienne le code pertinent, pas mille résultats de grep.
 
 Au-dessus, il y a les pièces ennuyeuses mais essentielles : un `CLAUDE.md` par projet qui encode les conventions et les pièges (le fichier au plus fort effet de levier que je maintiens ; [j'en ai parlé ailleurs](/fr/blog/claude-code-jira-mcp-legacy-codebase)), et quelques skills maison pour les workflows que je répète.
 
@@ -91,4 +91,4 @@ L'opposition « IDE IA vs agent en terminal » est un peu un piège. Ce n'est pa
 
 L'IDE est toujours ouvert dans une autre fenêtre. J'ai juste arrêté de lui demander de réfléchir.
 
-*trimcp et semtree, l'outillage Rust que j'ai construit, font partie de [rustkit-ai](/fr/experiences/rustkit-ai). Je détaillerai les chiffres de tokens derrière trimcp dans un prochain article.*
+*trimcp et semtree sont l'outillage Rust open source que j'ai construit ; [semtree](/fr/experiences/semtree) est mon projet principal. Je détaillerai les chiffres de tokens derrière trimcp dans un prochain article.*

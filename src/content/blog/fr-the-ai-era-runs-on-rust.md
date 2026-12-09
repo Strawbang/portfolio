@@ -9,7 +9,7 @@ img_alt: "Un terminal montrant une chaîne d'outils dev en Rust alimentant un ag
 draft: true
 lang: "fr"
 relatedPosts: ["semtree-local-semantic-code-search-rust", "why-i-left-the-ai-ide-for-the-terminal"]
-relatedWork: ["rustkit-ai"]
+relatedWork: ["semtree"]
 ---
 
 Regarde les outils que tu dégaines vraiment dans une journée. Pas les frameworks dont tu débats, les petits, tranchants, ceux que tu lances sans réfléchir. `ripgrep` pour la recherche. `fd` pour trouver des fichiers. `uv` pour les environnements Python. `ruff` pour le linting. `biome` pour formater du JavaScript. Delta pour les diffs. Il y a un motif caché dans cette liste, et une fois que tu le vois tu ne peux plus l'ignorer : ils sont presque tous écrits en Rust.
@@ -56,7 +56,7 @@ Donc la thèse n'est pas « Rust dévore le logiciel ». Elle est plus étroite 
 
 Ce n'est pas un avis de spectateur, pour moi. Quand j'ai déplacé mon workflow d'agent dans le terminal, les pièces que j'ai dû construire se trouvaient pile dans le chemin critique de l'agent, et ça a rendu le choix du langage évident.
 
-[trimcp](https://github.com/rustkit-ai/trimcp) est un proxy MCP qui s'intercale entre un agent et ses outils et compresse ce qui revient, pour que l'agent paie du signal et non du bruit. Un proxy sur le chemin critique ne peut pas être lui-même lent ou instable, sinon il ruine son propre intérêt. [semtree](https://github.com/rustkit-ai/semtree) fait de la recherche de code sémantique en local avec tree-sitter et des embeddings locaux, ce qui ne marche que parce que les briques Rust de parsing et d'embedding existent déjà. Les deux font partie de [rustkit-ai](/fr/experiences/rustkit-ai). Je m'appuie aussi sur [RTK](https://www.rtk-ai.app/) (Rust Token Killer), un proxy CLI open source que je n'ai pas construit mais branché à mon setup, et c'est parlant qu'un outil tiers qui résout la même classe de problème ait atterri sur le même langage.
+[trimcp](https://github.com/rustkit-ai/trimcp) est un proxy MCP qui s'intercale entre un agent et ses outils et compresse ce qui revient, pour que l'agent paie du signal et non du bruit. Un proxy sur le chemin critique ne peut pas être lui-même lent ou instable, sinon il ruine son propre intérêt. [semtree](https://github.com/Strawbang/semtree) fait de la recherche de code sémantique en local avec tree-sitter et des embeddings locaux, ce qui ne marche que parce que les briques Rust de parsing et d'embedding existent déjà. Je m'appuie aussi sur [RTK](https://www.rtk-ai.app/) (Rust Token Killer), un proxy CLI open source que je n'ai pas construit mais branché à mon setup, et c'est parlant qu'un outil tiers qui résout la même classe de problème ait atterri sur le même langage.
 
 Aucun de nous ne s'est concerté. On a chacun choisi Rust indépendamment parce que le problème, de l'outillage dans le chemin critique d'un agent, y ramenait sans cesse.
 
@@ -66,4 +66,4 @@ La prochaine fois que tu remarques qu'un outil que tu adores est écrit en Rust,
 
 Dans le prochain article, je descends d'un cran et je démonte un exemple concret : [semtree](/fr/blog/semtree-local-semantic-code-search-rust), et pourquoi faire de la recherche de code sémantique *sur ta propre machine*, sans clé d'API, n'est devenu praticable qu'à cause de ce même glissement.
 
-*trimcp et semtree sont l'outillage Rust que je construis sous [rustkit-ai](/fr/experiences/rustkit-ai). C'est le premier billet d'une courte série sur pourquoi Rust et l'ère de l'IA se sont trouvés.*
+*trimcp et semtree sont des outils Rust open source que je construis ; [semtree](/fr/experiences/semtree) est mon projet principal. C'est le premier billet d'une courte série sur pourquoi Rust et l'ère de l'IA se sont trouvés.*

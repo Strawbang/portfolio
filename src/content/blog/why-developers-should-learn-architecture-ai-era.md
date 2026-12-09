@@ -9,7 +9,7 @@ img_alt: "A developer directing an AI agent from an architecture diagram rather 
 draft: false
 lang: "en"
 relatedPosts: ["hexagonal-architecture-ai-agents", "software-craftsmanship-ai-era"]
-relatedWork: ["rustkit-ai"]
+relatedWork: ["semtree"]
 ---
 
 For most of my career, being a good developer meant being good at *producing* code. Fast, correct, idiomatic. That skill still matters, but it's quietly stopped being the one that sets you apart. An agent now produces code fast, correct, and idiomatic on demand. The part of the job that got scarce, and therefore valuable, is the part that decides *what should be produced and how it should be shaped*.

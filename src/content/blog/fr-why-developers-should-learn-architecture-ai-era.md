@@ -9,7 +9,7 @@ img_alt: "Un développeur pilotant un agent IA depuis un schéma d'architecture 
 draft: false
 lang: "fr"
 relatedPosts: ["hexagonal-architecture-ai-agents", "software-craftsmanship-ai-era"]
-relatedWork: ["rustkit-ai"]
+relatedWork: ["semtree"]
 ---
 
 Pendant l'essentiel de ma carrière, être un bon développeur voulait dire être bon pour *produire* du code. Vite, juste, idiomatique. Cette compétence compte toujours, mais elle a discrètement cessé d'être celle qui te distingue. Un agent produit désormais du code vite, juste et idiomatique, à la demande. La partie du métier devenue rare, et donc précieuse, c'est celle qui décide *ce qu'il faut produire et quelle forme lui donner*.

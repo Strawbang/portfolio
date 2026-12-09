@@ -89,3 +89,15 @@
   from = "/*"
   to = "/404"
   status = 404
+
+[[redirects]]
+  from = "/work/rustkit-ai"
+  to = "/work/semtree"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/fr/experiences/rustkit-ai"
+  to = "/fr/experiences/semtree"
+  status = 301
+  force = true

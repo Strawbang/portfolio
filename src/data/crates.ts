@@ -1,4 +1,4 @@
-// Per-crate download counts for the rustkit-ai published crates.
+// Per-crate download counts for the semtree crates.
 // Fetched at build time from the crates.io API, with a baked-in per-crate
 // fallback so the build never breaks (and a single failing crate doesn't
 // zero out) if crates.io is unreachable. Refresh the fallbacks periodically.
@@ -11,11 +11,10 @@ const FALLBACK: Record<string, number> = {
   'semtree-store': 171,
   'semtree-rag': 119,
   'semtree-cli': 20,
-  semstore: 79,
-  tersify: 133,
-  aimemo: 87,
-  trimcp: 30,
-  mcpkill: 28,
+  // Added later: no older snapshot, fetched at build time.
+  semtree: 0,
+  'semtree-analyze': 0,
+  'semtree-mcp': 0,
 };
 
 const CRATE_NAMES = Object.keys(FALLBACK);

@@ -9,7 +9,7 @@ img_alt: "A terminal session running an AI coding agent alongside git, shell, an
 draft: false
 lang: "en"
 relatedPosts: ["claude-code-jira-mcp-legacy-codebase", "model-context-protocol-mcp-cli-rust-ide"]
-relatedWork: ["rustkit-ai"]
+relatedWork: ["semtree"]
 ---
 
 For about a year, my coding assistant lived inside my editor. Autocomplete in the gutter, a chat panel on the right, inline diffs I could accept with a keystroke. It was good. Then one afternoon I closed it, opened a terminal, and started giving the same tasks to a CLI agent instead.
@@ -69,7 +69,7 @@ Three problems appeared almost immediately.
 
 **The commands were too expensive.** A lot of routine dev operations produce far more output than the agent needs. This one I didn't have to build myself: [**RTK**](https://www.rtk-ai.app/) (Rust Token Killer) is an open-source CLI proxy that transparently rewrites common commands so they return only the signal. I wired it in through Claude Code hooks, so it happens with zero overhead in the prompt and nothing for me to remember.
 
-**Finding the right code was too slow.** On a large repo, an agent can waste half a session just rediscovering structure. [**semtree**](https://github.com/rustkit-ai/semtree) does on-device semantic code search (tree-sitter parsing, local embeddings, an HNSW index, no API keys) so the agent can ask "where is the logic that does X?" and get the relevant code, not a thousand grep hits.
+**Finding the right code was too slow.** On a large repo, an agent can waste half a session just rediscovering structure. [**semtree**](https://github.com/Strawbang/semtree) does on-device semantic code search (tree-sitter parsing, local embeddings, an HNSW index, no API keys) so the agent can ask "where is the logic that does X?" and get the relevant code, not a thousand grep hits.
 
 On top of that sit the boring-but-essential pieces: a per-project `CLAUDE.md` that encodes the conventions and landmines (the single highest-leverage file I maintain; [I've written about that separately](/blog/claude-code-jira-mcp-legacy-codebase)), and a handful of custom skills for the workflows I repeat.
 
@@ -91,4 +91,4 @@ The framing of "AI IDE vs terminal agent" is a bit of a trap. It's not really CL
 
 The IDE is still open in another window. I just stopped asking it to do the thinking.
 
-*trimcp and semtree, the Rust tooling I built, are part of [rustkit-ai](/work/rustkit-ai). I'll break down the token numbers behind trimcp in a follow-up.*
+*trimcp and semtree are the open-source Rust tooling I built; [semtree](/work/semtree) is my main project. I'll break down the token numbers behind trimcp in a follow-up.*

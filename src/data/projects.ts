@@ -68,48 +68,28 @@ export const featured: FeaturedProject = {
   cta: { en: 'Visit the site', fr: 'Voir le site' },
 };
 
-/** Open-source suite: the rustkit-ai org (all public on GitHub). */
+/** Open source: semtree, my main project. */
 export const ossOrg = {
-  name: 'rustkit-ai',
-  href: 'https://github.com/rustkit-ai',
-  site: 'https://rustkit-ai.github.io/',
+  name: 'semtree',
+  href: 'https://github.com/Strawbang/semtree',
+  site: 'https://crates.io/crates/semtree',
   intro: {
-    en: 'An open-source organization of Rust tools for AI-assisted development, co-founded with Gokhan Kabar. Below, the tools I built.',
-    fr: "Une organisation open source d'outils Rust pour le développement assisté par IA, cofondée avec Gokhan Kabar. Ci-dessous, les outils que j'ai construits.",
+    en: 'semtree is my open-source project: semantic code search for large codebases, built in Rust and running locally by default.',
+    fr: "semtree est mon projet open source : une recherche sémantique de code pour les grandes bases de code, écrite en Rust et locale par défaut.",
   } as Localized,
-  install: 'brew install rustkit-ai/tap/semtree',
+  install: 'cargo install semtree-cli',
 };
 
 export const ossTools: OssTool[] = [
   {
     name: 'semtree',
-    href: 'https://github.com/rustkit-ai/semtree',
+    href: 'https://github.com/Strawbang/semtree',
     desc: {
       en: 'Semantic code search, local by default: tree-sitter parsing, on-device embeddings, hybrid vector and BM25 ranking, MCP server.',
       fr: 'Recherche sémantique de code, locale par défaut : parsing tree-sitter, embeddings sur la machine, classement hybride vecteurs et BM25, serveur MCP.',
     },
-    tags: ['Rust', 'tree-sitter', 'RAG'],
+    tags: ['Rust', 'tree-sitter', 'RAG', 'MCP'],
     crates: ['semtree', 'semtree-core', 'semtree-embed', 'semtree-parse', 'semtree-store', 'semtree-rag', 'semtree-analyze', 'semtree-cli', 'semtree-mcp'],
-  },
-  {
-    name: 'trimcp',
-    href: 'https://github.com/rustkit-ai/trimcp',
-    desc: {
-      en: 'MCP proxy that cuts LLM token costs by compressing tool output.',
-      fr: 'Proxy MCP qui réduit les coûts de tokens LLM en compressant la sortie des outils.',
-    },
-    tags: ['Rust', 'MCP'],
-    crates: ['trimcp'],
-  },
-  {
-    name: 'semstore',
-    href: 'https://github.com/rustkit-ai/semstore',
-    desc: {
-      en: 'Local semantic search for Rust apps: store text, search by meaning, no cloud. Co-written with Gokhan Kabar.',
-      fr: 'Recherche sémantique locale pour apps Rust : stocke du texte, cherche par sens, sans cloud. Coécrit avec Gokhan Kabar.',
-    },
-    tags: ['Rust', 'embeddings'],
-    crates: ['semstore'],
   },
 ];
 
@@ -128,26 +108,26 @@ export const projectsLabels: Record<ProjectLang, {
 }> = {
   en: {
     metaTitle: 'Projects | Djamel Bougouffa',
-    metaDescription: 'Products and open-source tools built by Djamel Bougouffa: a full-stack carpooling marketplace and a suite of local-first Rust tools for AI-assisted development.',
+    metaDescription: 'Products and open-source tools built by Djamel Bougouffa: a full-stack carpooling marketplace and semtree, local-first semantic code search in Rust.',
     heroTitle: 'Projects',
     heroTagline: 'What I build on my own: products taken end to end, and open-source tools I ship and maintain.',
     productsHeading: 'Products',
     ossHeading: 'Open source',
-    ossOrgCta: 'View the org on GitHub',
-    siteCta: 'Visit rustkit-ai.github.io',
-    installHint: 'Install any tool via Homebrew:',
+    ossOrgCta: 'View semtree on GitHub',
+    siteCta: 'semtree on crates.io',
+    installHint: 'Install the CLI:',
     statusLabel: 'Status',
   },
   fr: {
     metaTitle: 'Projets | Djamel Bougouffa',
-    metaDescription: "Produits et outils open source construits par Djamel Bougouffa : une marketplace de covoiturage full-stack et une suite d'outils Rust local-first pour le développement assisté par IA.",
+    metaDescription: "Produits et outils open source construits par Djamel Bougouffa : une marketplace de covoiturage full-stack et semtree, une recherche sémantique de code locale, en Rust.",
     heroTitle: 'Projets',
     heroTagline: "Ce que je construis en propre : des produits menés de bout en bout, et des outils open source que je publie et maintiens.",
     productsHeading: 'Produits',
     ossHeading: 'Open source',
-    ossOrgCta: "Voir l'organisation sur GitHub",
-    siteCta: 'Voir rustkit-ai.github.io',
-    installHint: 'Installez n’importe quel outil via Homebrew :',
+    ossOrgCta: 'Voir semtree sur GitHub',
+    siteCta: 'semtree sur crates.io',
+    installHint: 'Installer la CLI :',
     statusLabel: 'Statut',
   },
 };

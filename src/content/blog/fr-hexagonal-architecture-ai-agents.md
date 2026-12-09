@@ -9,7 +9,7 @@ img_alt: "Un schéma hexagonal ports-et-adaptateurs avec un agent IA travaillant
 draft: false
 lang: "fr"
 relatedPosts: ["software-craftsmanship-ai-era", "claude-code-jira-mcp-legacy-codebase"]
-relatedWork: ["rustkit-ai"]
+relatedWork: ["semtree"]
 ---
 
 On a adopté l'architecture hexagonale pour les humains qui reliraient le code plus tard. Il se trouve qu'on l'a aussi bâtie pour un lecteur qu'on n'avait pas vu venir : l'agent IA qui travaille sur la codebase aujourd'hui.

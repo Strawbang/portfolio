@@ -13,12 +13,12 @@ const dlMap = await getCratesDownloadMap();
 const locale = lang === 'fr' ? 'fr-FR' : 'en-US';
 const dlWord = lang === 'fr' ? 'téléchargements' : 'downloads';
 
-// Internal link to the detailed rustkit-ai experience page (SEO + builder↔consultant bridge).
-const workHref = lang === 'fr' ? '/fr/experiences/rustkit-ai' : '/work/rustkit-ai';
+// Internal link to the detailed semtree page (SEO + builder↔consultant bridge).
+const workHref = lang === 'fr' ? '/fr/experiences/semtree' : '/work/semtree';
 const bridgeText = lang === 'fr'
-  ? "Cet outillage est né d'un besoin réel rencontré en mission client."
-  : 'This tooling grew out of real R&D on client missions.';
-const bridgeCta = lang === 'fr' ? "Voir l'expérience rustkit-ai" : 'See the rustkit-ai experience';
+  ? "Il est né d'un besoin réel rencontré sur de grandes bases de code chez Ippon."
+  : 'It grew out of a real need on large codebases at Ippon.';
+const bridgeCta = lang === 'fr' ? 'Voir la fiche semtree' : 'See the semtree page';
 ---
 
 <section class="stack gap-8">
@@ -54,9 +54,6 @@ const bridgeCta = lang === 'fr' ? "Voir l'expérience rustkit-ai" : 'See the rus
   <!-- Open source -->
   <div class="group-block">
     <div class="oss-header">
-      <a class="oss-emblem-link" href={ossOrg.site} target="_blank" rel="noopener" aria-label={ossOrg.name}>
-        <img class="oss-emblem" src="/assets/optimized/rustkit-ai.webp" alt="rustkit-ai logo" width="56" height="56" loading="lazy" />
-      </a>
       <h2 class="group-heading">{l.ossHeading}</h2>
     </div>
     <p class="oss-intro">{ossOrg.intro[lang]}</p>
