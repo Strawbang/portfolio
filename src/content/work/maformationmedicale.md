@@ -5,9 +5,9 @@ relatedWork:
 publishDate: 2023-07-15 00:00:00
 img: /assets/optimized/maformationmedicale.webp
 img_alt: Website of Ma Formation Médicale
-role: Fullstack Developer
-startDate: 2020-09-01
-endDate: 2022-02-28
+role: Full-Stack Software Engineer
+startDate: 2020-10-01
+endDate: 2021-12-31
 description: |
   Full-Stack Engineer at Ma Formation Médicale: PHP to JavaScript migration, +40% performance, component architecture, Docker Swarm, Jenkins, Traefik DevOps
 tags:

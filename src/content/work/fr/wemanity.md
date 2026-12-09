@@ -4,7 +4,7 @@ publishDate: 2024-03-01 00:00:00
 img: /assets/optimized/wemanity.webp
 imgType: logo
 img_alt: Logo de Wemanity Group
-role: Développeur Full-Stack
+role: Ingénieur Logiciel Full-Stack
 startDate: 2022-03-01
 endDate: 2024-03-31
 description: |
