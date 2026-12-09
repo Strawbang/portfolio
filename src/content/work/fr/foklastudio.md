@@ -36,7 +36,7 @@ stack:
 
 ### Transformation digitale chez Fokal Studio
 
-<p>Fokal Studio a été ma première expérience professionnelle après mes études, une agence digitale livrant des solutions web sur mesure pour une clientèle variée. Dès le départ, j'ai eu la responsabilité technique complète des projets, naviguant entre front-end, back-end et infrastructure selon les besoins de chaque livraison. Cet environnement, sans filet de sécurité d'ingénieurs seniors, m'a obligé à développer très tôt des réflexes d'architecture solides, des compétences en communication client et une vraie discipline de livraison.</p>
+<p>Fokal Studio a été ma première expérience professionnelle, en alternance pendant ma licence, dans une agence digitale livrant des solutions web sur mesure pour une clientèle variée. Dès le départ, j'ai eu la responsabilité technique complète des projets, naviguant entre front-end, back-end et infrastructure selon les besoins de chaque livraison. Cet environnement, sans filet de sécurité d'ingénieurs seniors, m'a obligé à développer très tôt des réflexes d'architecture solides, des compétences en communication client et une vraie discipline de livraison.</p>
 
 #### Projets clés
 

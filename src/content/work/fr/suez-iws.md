@@ -12,7 +12,7 @@ imgType: logo
 role: Ingénieur Logiciel Full-Stack
 startDate: 2026-03-01
 description: |
-  Modernisation frontend de Pléco chez Suez IWS : migration d'une UI Liferay legacy vers des micro frontends Angular, refonte complète du design et renforcement sécurité sur une plateforme B2B enterprise critique
+  Mission Ippon sur Pléco, l'extranet B2B réglementé de Suez IWS pour le suivi des déchets dangereux : refonte de la chaîne CI/CD, renforcement de la sécurité et migration en cours d'un front Liferay legacy vers des micro frontends Angular
 tags:
   - Modernisation Legacy
   - Front-End
@@ -46,9 +46,9 @@ stack:
 
 ### Développement Full-Stack sur Pléco : Extranet Enterprise SUEZ IWS
 
-<p>SUEZ IWS (Industrial Waste Specialties) est un spécialiste du recyclage et de la valorisation des déchets dangereux, intervenant auprès d'entreprises, collectivités, sites industriels et prestataires de gestion des déchets. Développé initialement par Ippon Technologies, Pléco est l'extranet B2B enterprise de SUEZ IWS qui digitalise l'ensemble du cycle de vie de la gestion des déchets dangereux. En tant que Développeur Full-Stack via Ippon Technologies depuis mars 2026, je contribue au développement continu et à la maintenance de la plateforme.</p>
+<p>SUEZ IWS (Industrial Waste Specialties) est un spécialiste du recyclage et de la valorisation des déchets dangereux, intervenant auprès d'entreprises, collectivités, sites industriels et prestataires de gestion des déchets. Développé initialement par Ippon Technologies, Pléco est l'extranet B2B enterprise de SUEZ IWS qui digitalise l'ensemble du cycle de vie de la gestion des déchets dangereux. En tant qu'Ingénieur Logiciel Full-Stack en mission pour Ippon Technologies depuis mars 2026, je contribue au développement continu et à la maintenance de la plateforme.</p>
 
-#### Pléco : Une plateforme B2B critique
+#### Pléco : une plateforme B2B réglementée
 
 <p>Pléco est un extranet multilingue (FR/EN/IT) centralisant des processus autrefois papier ou fragmentés en un workflow digital unifié. Utilisé par des clients industriels à l'échelle nationale, il propose :</p>
 
@@ -69,9 +69,9 @@ stack:
 
 <p>En parallèle du travail frontend et backend, je refais la pipeline CI/CD de zéro pour rétablir une industrialisation correcte du processus d'intégration continue. Cela inclut la remise en place de l'exécution automatisée des tests, la structuration de cycles de build et de déploiement indépendants par module micro frontend, et la fiabilisation de la pipeline pour supporter la livraison continue de features sans régressions.</p>
 
-#### Refonte design & renforcement sécurité
+#### Renforcement de la sécurité
 
-<p>La modernisation va au-delà de l'architecture : une refonte complète du système de design améliore la cohérence UX sur l'interface multilingue de la plateforme (FR/EN/IT). En parallèle, les améliorations sécurité portent sur les flux d'authentification, le contrôle d'accès et la surface d'exposition des données, exigences critiques pour une plateforme gérant des données de déchets dangereux réglementés pour des clients industriels.</p>
+<p>Le travail de sécurité porte sur les flux d'authentification, le contrôle d'accès et la surface d'exposition des données, exigences critiques pour une plateforme gérant des données de déchets dangereux réglementés pour des clients industriels.</p>
 
 #### Références
 
