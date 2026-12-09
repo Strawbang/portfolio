@@ -23,7 +23,8 @@ export interface OssTool {
   href: string;          // GitHub repo
   desc: Localized;
   tags: string[];
-  crates: string[];      // crates.io crate names to sum downloads for
+  crate: string;         // main crate on crates.io
+  facts: Localized;      // short, verifiable facts shown on the card
 }
 
 /** Featured product: the end-to-end, multi-surface build. */
@@ -89,7 +90,8 @@ export const ossTools: OssTool[] = [
       fr: 'Recherche sémantique de code, locale par défaut : parsing tree-sitter, embeddings sur la machine, classement hybride vecteurs et BM25, serveur MCP.',
     },
     tags: ['Rust', 'tree-sitter', 'RAG', 'MCP'],
-    crates: ['semtree', 'semtree-core', 'semtree-embed', 'semtree-parse', 'semtree-store', 'semtree-rag', 'semtree-analyze', 'semtree-cli', 'semtree-mcp'],
+    crate: 'semtree',
+    facts: { en: 'v0.5 · 9 crates · 83 tests', fr: 'v0.5 · 9 crates · 83 tests' },
   },
 ];
 
