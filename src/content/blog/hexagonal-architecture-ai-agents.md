@@ -9,7 +9,7 @@ img_alt: "A hexagonal ports-and-adapters diagram with an AI agent working on the
 draft: false
 lang: "en"
 relatedPosts: ["software-craftsmanship-ai-era", "claude-code-jira-mcp-legacy-codebase", "stack-standardization-80-percent-faster"]
-relatedWork: ["rustkit-ai"]
+relatedWork: ["semtree"]
 ---
 
 We adopted hexagonal architecture for the humans who would read the code later. It turns out we also built it for a reader we didn't see coming: the AI agent working on the codebase today.

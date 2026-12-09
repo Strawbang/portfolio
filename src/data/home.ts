@@ -57,7 +57,7 @@ export const home: Record<HomeLang, HomeCopy> = {
         title: 'semtree',
         org: 'Open source, Rust',
         fact: 'Semantic code search, local by default: tree-sitter chunking across 20 languages, on-device embeddings, hybrid vector and BM25 ranking, and an MCP server for coding agents. 9 crates on crates.io.',
-        proof: { label: 'Source on GitHub', href: 'https://github.com/rustkit-ai/semtree' },
+        proof: { label: 'Source on GitHub', href: 'https://github.com/Strawbang/semtree' },
         media: {
           mp4: '/assets/semtree/demo.mp4',
           poster: '/assets/semtree/demo-poster.webp',
@@ -116,7 +116,7 @@ export const home: Record<HomeLang, HomeCopy> = {
         title: 'semtree',
         org: 'Open source, Rust',
         fact: 'Recherche sémantique de code, locale par défaut : découpage tree-sitter sur 20 langages, embeddings calculés sur la machine, classement hybride vecteurs et BM25, et un serveur MCP pour les agents de code. 9 crates sur crates.io.',
-        proof: { label: 'Code sur GitHub', href: 'https://github.com/rustkit-ai/semtree' },
+        proof: { label: 'Code sur GitHub', href: 'https://github.com/Strawbang/semtree' },
         media: {
           mp4: '/assets/semtree/demo.mp4',
           poster: '/assets/semtree/demo-poster.webp',

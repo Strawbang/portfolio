@@ -77,8 +77,8 @@ export const aboutFaq: Record<'en' | 'fr', { heading: string; items: FaqItem[] }
         answer: 'His core stack is TypeScript, React, Angular, Node.js, Java and Rust. He also works hands-on with AI tooling (RAG, MCP, and LLM integration) and DevOps practices including Docker, Kubernetes, and CI/CD pipelines.',
       },
       {
-        question: 'What open-source tools has Djamel Bougouffa built?',
-        answer: 'He co-founded rustkit-ai, an open-source organization of Rust tools for AI-assisted development, where he built semtree (semantic code search that runs locally by default, with tree-sitter and on-device embeddings) and trimcp (an MCP proxy that compresses tool output to save tokens).',
+        question: 'What open-source project does Djamel Bougouffa maintain?',
+        answer: 'He is the author and maintainer of semtree, semantic code search for large codebases, built in Rust and running locally by default: tree-sitter parsing, on-device embeddings, hybrid vector and BM25 ranking, and an MCP server for coding agents. It is published as 9 crates on crates.io under MIT.',
       },
       {
         question: 'How can I contact Djamel Bougouffa?',
@@ -102,8 +102,8 @@ export const aboutFaq: Record<'en' | 'fr', { heading: string; items: FaqItem[] }
         answer: "Son socle technique repose sur TypeScript, React, Angular, Node.js, Java et Rust. Il travaille aussi concrètement avec les outils IA (RAG, MCP, intégration LLM) et les pratiques DevOps : Docker, Kubernetes et pipelines CI/CD.",
       },
       {
-        question: 'Quels outils open source Djamel Bougouffa a-t-il créés ?',
-        answer: "Il a cofondé rustkit-ai, une organisation open source d'outils Rust pour le développement assisté par IA, où il a construit semtree (recherche sémantique de code, locale par défaut, avec tree-sitter et des embeddings calculés sur la machine) et trimcp (un proxy MCP qui compresse la sortie des outils pour économiser des tokens).",
+        question: 'Quel projet open source Djamel Bougouffa maintient-il ?',
+        answer: "Il est l'auteur et le mainteneur de semtree, une recherche sémantique de code pour les grandes bases de code, écrite en Rust et locale par défaut : parsing tree-sitter, embeddings calculés sur la machine, classement hybride vecteurs et BM25, et un serveur MCP pour les agents de code. Elle est publiée en 9 crates sur crates.io sous licence MIT.",
       },
       {
         question: 'Comment contacter Djamel Bougouffa ?',

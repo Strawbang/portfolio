@@ -9,7 +9,7 @@ img_alt: "A developer's path from JavaScript and Java into Rust, with the borrow
 draft: true
 lang: "en"
 relatedPosts: ["the-ai-era-runs-on-rust", "why-developers-should-learn-architecture-ai-era"]
-relatedWork: ["rustkit-ai"]
+relatedWork: ["semtree"]
 ---
 
 I came up in garbage-collected languages. JavaScript paid my bills for years, Java built the serious backends, and in both I never once thought about who *owned* a piece of memory. I allocated things, used them, and trusted a runtime to clean up behind me. That's not laziness, it's the whole point of those languages, and it worked.
@@ -59,4 +59,4 @@ I didn't fall in love with Rust because it's elegant or fast, though it's both. 
 
 That closes this little series on Rust and the AI era: [why the tools switched](/blog/the-ai-era-runs-on-rust), [what that looks like in one tool](/blog/semtree-local-semantic-code-search-rust), and now what it took to actually learn the language underneath them.
 
-*The Rust tooling I build lives at [rustkit-ai](/work/rustkit-ai). If you're a JS or Java developer weighing the jump, the honest summary is: hard for two weeks, worth it for a lifetime of clearer thinking.*
+*My main Rust project is [semtree](/work/semtree), open source on GitHub. If you're a JS or Java developer weighing the jump, the honest summary is: hard for two weeks, worth it for a lifetime of clearer thinking.*

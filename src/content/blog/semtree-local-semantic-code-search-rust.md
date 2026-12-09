@@ -9,14 +9,14 @@ img_alt: "A diagram of code being parsed by tree-sitter, embedded locally, and i
 draft: true
 lang: "en"
 relatedPosts: ["the-ai-era-runs-on-rust", "why-i-left-the-ai-ide-for-the-terminal"]
-relatedWork: ["rustkit-ai"]
+relatedWork: ["semtree"]
 ---
 
 Give a coding agent a real repository and watch where the time goes. A surprising amount of it isn't spent writing code. It's spent *finding* the code: greping for a symbol, opening the wrong file, greping again with a different guess, following an import, backing out. On a small project that's a few seconds. On a large or legacy codebase it can eat half a session, and every one of those dead-end reads is tokens you paid for.
 
 The root cause is simple and old: `grep` matches words, not meaning. If the logic you want is called `computeInvoiceTotal` and you search for "billing," you get nothing, even though that function *is* the billing. A human bridges that gap with memory and intuition. An agent dropped into an unfamiliar repo has neither. It needs a way to ask "where is the code that does X?" and get an answer based on what the code *means*, not which words happen to be in it.
 
-That's the gap [semtree](https://github.com/rustkit-ai/semtree) fills, and the interesting part is the constraint I put on it: it all runs on your own machine. No cloud, no API keys, nothing leaves your laptop. This post is how that works, and why it only became practical because of the Rust shift I wrote about in [the last post](/blog/the-ai-era-runs-on-rust).
+That's the gap [semtree](https://github.com/Strawbang/semtree) fills, and the interesting part is the constraint I put on it: it all runs on your own machine. No cloud, no API keys, nothing leaves your laptop. This post is how that works, and why it only became practical because of the Rust shift I wrote about in [the last post](/blog/the-ai-era-runs-on-rust).
 
 ## What "semantic" actually buys you
 
@@ -65,4 +65,4 @@ The reason semtree can run entirely on your machine, with no keys and no cloud, 
 
 Next, and last in this series, I'll get personal about the language itself: [what actually clicked when I moved from JavaScript and Java to Rust](/blog/from-javascript-java-to-rust-what-clicked), and what didn't.
 
-*semtree is open source and part of [rustkit-ai](/work/rustkit-ai), the org where I build my Rust tooling for AI-assisted development.*
+*semtree is open source ([GitHub](https://github.com/Strawbang/semtree)), and it is my main project. More on [its page](/work/semtree).*
