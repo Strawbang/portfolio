@@ -36,7 +36,7 @@ stack:
 
 ### Driving Digital Transformation at Fokal Studio
 
-<p>Fokal Studio was my first professional experience after finishing my studies, a digital agency delivering custom web solutions for a diverse client base. From day one, I was given full technical ownership of projects, moving between front-end, back-end, and infrastructure depending on what each delivery required. This environment, where there was no safety net of senior engineers to defer to, forced me to develop strong architectural instincts, client communication skills, and delivery discipline early in my career.</p>
+<p>Fokal Studio was my first professional experience, a work-study apprenticeship alongside my bachelor's degree at a digital agency delivering custom web solutions for a diverse client base. From day one, I was given full technical ownership of projects, moving between front-end, back-end, and infrastructure depending on what each delivery required. This environment, where there was no safety net of senior engineers to defer to, forced me to develop strong architectural instincts, client communication skills, and delivery discipline early in my career.</p>
 
 #### Key Projects
 
