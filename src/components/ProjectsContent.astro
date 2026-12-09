@@ -1,6 +1,5 @@
 ---
 import { featured, ossOrg, ossTools, projectsLabels, type ProjectLang } from '../data/projects';
-import { getCratesDownloadMap, sumDownloads } from '../data/crates';
 
 interface Props {
   lang: ProjectLang;
@@ -9,9 +8,6 @@ interface Props {
 const { lang } = Astro.props;
 const l = projectsLabels[lang];
 
-const dlMap = await getCratesDownloadMap();
-const locale = lang === 'fr' ? 'fr-FR' : 'en-US';
-const dlWord = lang === 'fr' ? 'téléchargements' : 'downloads';
 
 // Internal link to the detailed semtree page (SEO + builder↔consultant bridge).
 const workHref = lang === 'fr' ? '/fr/experiences/semtree' : '/work/semtree';
@@ -66,8 +62,7 @@ const bridgeCta = lang === 'fr' ? 'Voir la fiche semtree' : 'See the semtree pag
 
     <ul class="oss-grid">
       {ossTools.map((tool) => {
-        const dl = sumDownloads(dlMap, tool.crates);
-        const cratesUrl = `https://crates.io/crates/${tool.crates[0]}`;
+        const cratesUrl = `https://crates.io/crates/${tool.crate}`;
         return (
         <li class="oss-card">
           <span class="oss-name">{tool.name}</span>
@@ -76,11 +71,7 @@ const bridgeCta = lang === 'fr' ? 'Voir la fiche semtree' : 'See the semtree pag
             {tool.tags.map((t) => <li class="tag">{t}</li>)}
           </ul>
           <div class="oss-foot">
-            {dl > 0 && (
-              <a class="oss-dl" href={cratesUrl} target="_blank" rel="noopener">
-                {dl.toLocaleString(locale)} {dlWord} ↗
-              </a>
-            )}
+            <a class="oss-dl" href={cratesUrl} target="_blank" rel="noopener">{tool.facts[lang]} ↗</a>
             <a class="oss-repo" href={tool.href} target="_blank" rel="noopener">GitHub ↗</a>
           </div>
         </li>
