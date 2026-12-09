@@ -9,7 +9,7 @@ publishDate: 2026-03-01 00:00:00
 img: /assets/optimized/suez.webp
 img_alt: Suez IWS logo
 imgType: logo
-role: Full-Stack Developer
+role: Full-Stack Software Engineer
 startDate: 2026-03-01
 description: |
   Frontend modernization of Pléco at Suez IWS: migrating a legacy Liferay UI to Angular micro frontends, full design overhaul, and security hardening on a mission-critical enterprise B2B platform

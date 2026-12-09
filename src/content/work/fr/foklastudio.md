@@ -18,13 +18,12 @@ keywords:
   - PHP
   - Directus
   - Headless CMS
-  - Tech Lead
   - Architecture Composants
 engagementType: company
 teamSize: "~3"
 companySize: "~15"
 context: greenfield
-workplace: On-site
+workplace: Hybrid
 stack:
   Backend:
     - PHP

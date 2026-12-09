@@ -3,7 +3,7 @@ title: METRO France
 publishDate: 2023-06-15 00:00:00
 img: /assets/optimized/metro-france.webp
 img_alt: Parking of METRO France Nanterre
-role: Fullstack Developer
+role: Full-Stack Software Engineer
 startDate: 2022-03-01
 endDate: 2024-03-31
 description: |
@@ -31,7 +31,7 @@ engagementType: client
 teamSize: "~6"
 companySize: "~3000"
 context: legacy
-workplace: Hybrid
+workplace: Remote
 stack:
   Frontend:
     - TypeScript

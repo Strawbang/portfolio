@@ -115,10 +115,6 @@ const faq = aboutFaq['fr'];
               <p><a href={`mailto:${contact.email}`}>{contact.email}</a></p>
             </div>
             <div class="contact-item">
-              <h3>Phone</h3>
-              <p><a href={`tel:${contact.phone}`}>{contact.phone}</a></p>
-            </div>
-            <div class="contact-item">
               <h3>LinkedIn</h3>
               <p><a href={contact.linkedin} target="_blank" rel="noopener noreferrer">{contact.linkedin.replace('https://', '')}</a></p>
             </div>
@@ -147,12 +143,11 @@ const faq = aboutFaq['fr'];
 
   <SchemaOrgPerson
     name="Djamel Bougouffa"
-    jobTitle="Ingénieur logiciel senior"
+    jobTitle="Ingénieur logiciel"
     description={l.metaDescription}
     image="https://djamel-bougouffa.com/assets/at-work.webp"
     url="https://djamel-bougouffa.com/fr/a-propos/"
     email={contact.email}
-    telephone={contact.phone}
     sameAs={[contact.github, contact.linkedin, "https://twitter.com/strawbang", "https://dev.to/strawbang", "https://medium.com/@strawbang"]}
     knowsLanguage={["fr", "en"]}
     workLocation={{ name: "France (remote)" }}
