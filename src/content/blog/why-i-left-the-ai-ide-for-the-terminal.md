@@ -1,7 +1,8 @@
 ---
 title: "Why I Left the AI IDE for the Terminal, and Built Tooling Around It"
-description: "I traded my AI-enhanced IDE for a terminal agent. It stuck, not because the terminal is cooler, but because it's composable. Here's what changed, the honest trade-offs, and the tooling I had to build."
+description: "I swapped my AI-enhanced IDE for a terminal agent. It stuck because it's composable, not because it's cooler. The trade-offs and the tooling I built."
 publishDate: 2026-07-01
+updatedDate: 2026-12-04
 tags: ["AI", "Software Engineering"]
 keywords: ["Claude Code", "CLI coding agents", "AI IDE vs terminal", "terminal AI agent", "trimcp", "semtree", "MCP", "Rust developer tools"]
 img: "/assets/blog/why-i-left-the-ai-ide-for-the-terminal.webp"

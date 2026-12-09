@@ -1,7 +1,8 @@
 ---
 title: "Créer un portfolio ultra-rapide avec Astro et le déployer sur Netlify"
-description: "Comment créer un portfolio performant avec Astro et le thème Portfolio, puis le déployer facilement sur Netlify."
+description: "Comment créer un portfolio performant avec Astro et le thème Portfolio, puis le déployer sur Netlify en visant un score Lighthouse de 100/100."
 publishDate: "2023-07-24"
+updatedDate: "2026-12-04"
 tags: ["Front-End", "Software Engineering"]
 keywords: ["Astro", "JavaScript", "Netlify", "Développement Web", "Tutoriel"]
 img: "/assets/stats-website.webp"

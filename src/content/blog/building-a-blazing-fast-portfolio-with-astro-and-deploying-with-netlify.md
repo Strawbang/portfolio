@@ -1,7 +1,8 @@
 ---
 title: "Building a Blazing-Fast Portfolio with Astro and Deploying with Netlify"
-description: "How to create a lightning-fast portfolio using Astro with the Portfolio theme and deploy it effortlessly with Netlify."
+description: "How to create a lightning-fast portfolio using Astro with the Portfolio theme, then deploy it to Netlify and keep a 100/100 Lighthouse score."
 publishDate: "2023-07-24"
+updatedDate: "2026-12-04"
 tags: ["Front-End", "Software Engineering"]
 keywords: ["Astro", "JavaScript", "Netlify", "Web Development", "Tutorial"]
 img: "/assets/stats-website.webp"
